@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fcc-showcase"
+version = "0.1.0"
+description = "Interactive Marimo WASM showcase for freeCodeCamp solutions"
+requires-python = ">=3.11"
+dependencies = [
+    "marimo>=0.13.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools]
+packages = ["fcc_solutions", "showcase_core"]
+
+[tool.setuptools.package-dir]
+fcc_solutions = "python"
+showcase_core = "showcase_core"
+
+[tool.setuptools.package-data]
+fcc_solutions = ["*.md"]
+
+[tool.marimo.display]
+theme = "dark"

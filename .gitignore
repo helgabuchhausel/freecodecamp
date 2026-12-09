@@ -1,2 +1,14 @@
 .vscode/settings.json
 *.pyc
+__pycache__/
+*.egg-info/
+*.whl
+*.zip
+.pytest_cache/
+.marimo/
+.venv/
+build/
+dist/
+showcase/public/wheels/
+.DS_Store
+Thumbs.db

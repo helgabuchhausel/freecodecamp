@@ -1,0 +1,11 @@
+[build]
+  command = "curl -LsSf https://astral.sh/uv/install.sh | sh && export PATH=\"$HOME/.local/bin:$PATH\" && uv sync --frozen && uv run python build.py"
+  publish = "dist"
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
+
+[[headers]]
+  for = "/public/wheels/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
